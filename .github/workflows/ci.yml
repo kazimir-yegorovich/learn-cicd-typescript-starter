@@ -45,3 +45,6 @@ jobs:
 
       - name: Check formatting
         run: npm run format:write
+
+      - name: Check lint
+        run: npm run lint
