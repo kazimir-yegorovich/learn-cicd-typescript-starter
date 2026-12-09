@@ -47,4 +47,4 @@ jobs:
         run: npm run format:write
 
       - name: Check lint
-        run: npm run lint
+        run: npm run lint -- --max-warnings=0
